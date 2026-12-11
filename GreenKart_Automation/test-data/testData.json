@@ -1,0 +1,51 @@
+{
+    "homepage": {
+        "expectedTitle": "GreenKart - veg and fruits kart",
+        "defaultProductCount": 30
+    },
+    "search": {
+        "existingProduct": "Brocolli",
+        "nonExistingProduct": "DragonfruitXYZ",
+        "randomText": "@#$987XYZ!",
+        "noResultsText": "Sorry, no products matched your search!"
+    },
+    "cart": {
+        "singleProduct": {
+            "name": "Brocolli",
+            "fullName": "Brocolli - 1 Kg",
+            "unitPrice": 120,
+            "quantity": 3
+        },
+        "multipleProducts": [
+            {
+                "name": "Brocolli",
+                "fullName": "Brocolli - 1 Kg",
+                "unitPrice": 120,
+                "quantity": 2
+            },
+            {
+                "name": "Cucumber",
+                "fullName": "Cucumber - 1 Kg",
+                "unitPrice": 48,
+                "quantity": 3
+            }
+        ],
+        "emptyCartMessage": "You cart is empty!"
+    },
+    "navigation": {
+        "dealsUrlPart": "#/offers",
+        "dealsTableHeaders": ["Veg/fruit name", "Price", "Discount price"],
+        "flightBookingUrlPart": "dropdownsPractise"
+    },
+    "flightBooking": {
+        "departureCityCode": "BLR",
+        "departureCityName": "Bengaluru (BLR)",
+        "destinationCityCode": "MAA",
+        "destinationCityName": "Chennai (MAA)",
+        "journeyType": "Round Trip"
+    },
+    "expected": {
+        "minimumProductCount": 1,
+        "noProductCount": 0
+    }
+}
