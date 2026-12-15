@@ -1,4 +1,4 @@
-# GreenKart E-Commerce Website – Automation Testing Framework
+# GreenKart-Playwright-Automation
 
 A JavaScript-based End-to-End (E2E) test automation framework developed using **Playwright** and **Node.js** to automate functional testing of the GreenKart e-commerce application.
 
@@ -367,6 +367,11 @@ npx allure generate allure-results --clean -o allure-report
 ```bash
 npx allure open allure-report
 ```
+
+### Allure report screenshot 
+
+<img width="1365" height="506" alt="image" src="https://github.com/user-attachments/assets/0f5c38ab-f3e5-4bc1-b8e9-9ca5f305764e" />
+
 
 The generated report can be used to review:
 
